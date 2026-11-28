@@ -1,12 +1,6 @@
 # Football Club Manager (Data Structures Project - C)
 
-نظام إدارة نادي كورة بلغة C يغطي منهج الـ Data Structures بالكامل (Console).
-
-## التشغيل
-- Linux / Mac: `make` ثم `./football_manager`
-- Windows (MinGW): شغّل `build.bat` ثم `football_manager.exe`
-- أو مباشرة: `gcc -std=c99 -o football_manager *.c`
-- **نصيحة:** اختار رقم `20` من القائمة لتحميل بيانات تجريبية جاهزة.
+نظام إدارة نادي كورة بلغة C يغطي منهج الـ Data Structures بالكامل.
 
 ## ربط المنهج بالمشروع
 | الفصل | الملف | الاستخدام |
